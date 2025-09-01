@@ -1,0 +1,25 @@
+{
+  "pedidos_prontos": "PEDIDOS PRONTOS",
+  "pedidos_em_preparos": "PEDIDOS EM PREPAROS",
+  "montagem_em_preparo": "MONTAGEM EM PREPARO",
+  "montagem_pronto": "MONTAGEM PRONTA",
+	"dentro_do_prazo": "DENTRO DO PRAZO",
+  "configuracoes_do_painel": "CONFIGURAÇÕES DO PAINEL",
+  "configuracao_servidor": "CONFIGURAÇÃO DO SERVIDOR",
+  "servidor": "Servidor",
+  "porta": "Porta",
+  "broker": "Broker",
+  "loja": "Loja",
+  "tempo": "Tempo",
+  "tag_cardapio": "Tag do Cardápio",
+  "tempo_limite_limpeza": "Tempo limite de limpeza",
+  "tempo_limite": "Tempo limite",
+  "cardapio": "Cardápio",
+  "operador_ativo": "Operador ativo",
+  "montagem_ativo": "Montagem ativa",
+  "nao": "Não",
+  "sim": "Sim",
+  "linguagem": "Linguagem",
+  "salvar": "Salvar"
+
+}

@@ -1,0 +1,25 @@
+{
+  "pedidos_prontos": "PEDIDOS LISTOS",
+  "pedidos_em_preparos": "PEDIDOS EN PREPARACIÓN",
+  "configuracoes_do_painel": "CONFIGURACIÓN DEL PANEL",
+  "montagem_em_preparo": "MONTAJE EN PREPARACIÓN",
+  "montagem_pronto": "MONTAJE LISTO",
+	"dentro_do_prazo": "DENTRO DEL PLAZO",
+  "configuracao_servidor": "CONFIGURACIÓN DEL SERVIDOR",
+  "servidor":"Servidor",
+  "porta":"Puerto",
+  "broker":"Broker",
+  "loja":"Tienda",
+  "tempo":"Tiempo",
+  "tag_cardapio":"Etiqueta de menú",
+  "tempo_limite_limpeza":"Tiempo límite de limpieza",
+  "tempo_limite":"Tiempo límite",
+  "cardapio":"Menú",
+  "operador_ativo": "Operador activo",
+  "montagem_ativo": "Montaje activo",
+  "nao": "No",
+  "sim": "Sí",
+  "linguagem": "Lenguaje",
+  "salvar": "Guardar"
+
+}

@@ -1,0 +1,25 @@
+{
+  "pedidos_prontos": " READY ORDERS",
+  "pedidos_em_preparos": "ORDERS IN PREPARATION",
+  "montagem_em_preparo": "ASSEMBLY IN PREPARATION",
+  "montagem_pronto": "ASSEMBLY READY",
+	"dentro_do_prazo": "WITHIN DEADLINE",
+  "configuracoes_do_painel": "PANEL SETTINGS",
+  "configuracao_servidor": "SERVER SETTINGS",
+  "servidor": "Server",
+  "porta": "Port",
+  "broker": "Broker",
+  "loja": "Store",
+  "tempo": "Time",
+  "tag_cardapio": "Menu Tag",
+  "tempo_limite_limpeza": "Cleaning Time Limit",
+  "tempo_limite": "Time Limit",
+  "cardapio": "Menu",
+  "operador_ativo": "Active Operator",
+  "montagem_ativo": "Active Assembly",
+  "nao": "No",
+  "sim": "Yes",
+  "linguagem": "Language",
+  "salvar": "Save"
+
+}
